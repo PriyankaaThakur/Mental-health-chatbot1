@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model cache (downloaded on first run)
+.cache/
+
+# Data files (optional - remove if you want them in repo)
+*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

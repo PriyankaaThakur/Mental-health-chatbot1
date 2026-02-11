@@ -1,0 +1,27 @@
+# =============================================================================
+# Mental Health Support Chatbot - Python Dependencies
+# =============================================================================
+# 
+# This project is designed to run on CPU-only machines (no GPU required).
+# Install dependencies with: pip install -r requirements.txt
+#
+# Note: The transformers library will download models on first run.
+# This may take several minutes depending on your internet connection.
+#
+# =============================================================================
+
+# Web Framework
+Flask>=3.0.0
+
+# Machine Learning / NLP
+transformers>=4.36.0
+torch>=2.1.0
+
+# Utilities
+sentencepiece>=0.1.99  # Required for T5 tokenizer
+
+# Production Server (for deployment)
+gunicorn>=21.2.0
+
+# Development Dependencies (optional)
+# python-dotenv>=1.0.0  # For environment variable management

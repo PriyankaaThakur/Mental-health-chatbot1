@@ -1,0 +1,6 @@
+# Lightweight requirements for LITE_MODE deployment (free tier)
+# Use: pip install -r requirements-lite.txt
+# Set LITE_MODE=1 when deploying
+
+Flask>=3.0.0
+gunicorn>=21.2.0
